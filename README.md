@@ -90,35 +90,12 @@ HTML5: estrutura semântica de todas as telas
 Nesta etapa foi desenvolvida apenas a estrutura das telas em HTML.
 
 Estrutura do projeto
-front-end/
-└── Destiny/
-    └── src/
-        └── assets/
-            ├── html/
-            │   ├── index.html
-            │   ├── telainicial.html
-            │   ├── criarconta.html
-            │   ├── esqueceuseusdados.html
-            │   ├── termosdeservico.html
-            │   ├── verificacaoidade.html
-            │   ├── nome.html
-            │   ├── idade.html
-            │   ├── genero.html
-            │   ├── orientacaosexual.html
-            │   ├── interesses.html
-            │   ├── localizacao.html
-            │   ├── foto.html
-            │   ├── fotoPerfil.html
-            │   ├── feed.html
-            │   ├── buscar.html
-            │   ├── match.html
-            │   ├── detalhesusuario.html
-            │   ├── meuperfil.html
-            │   ├── configuracoes.html
-            │   ├── denuncia.html
-            │   ├── mensagens.html
-            │   └── chat.html
-            └── images/
+
+O código das telas fica em Destiny/src/assets/:
+
+Pasta	Conteúdo
+Destiny/src/assets/html/	As 23 telas do app em HTML
+Destiny/src/assets/images/	Imagens usadas nas telas
 Objetivo
 
 Criar a estrutura completa de um app de relacionamento, cobrindo todo o fluxo do usuário: cadastro, montagem do perfil, descoberta de pessoas, matches e conversas, além de recursos de segurança como verificação de idade e denúncia.
